@@ -1,0 +1,11 @@
+.venv/
+.next/
+*.pyd
+.env
+.env.local
+node_modules/
+__pycache__/
+*.db
+backend/uploads/
+backend/tests/test_uploads/
+tmp*/
